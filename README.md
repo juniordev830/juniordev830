@@ -52,11 +52,11 @@
 
 <!-- CONTRIBUTIONS:START -->
 
-<!-- CONTRIBUTIONS:METRICS <strong>509</strong><strong>1</strong><strong>944</strong><strong>5.143</strong> -->
+<!-- CONTRIBUTIONS:METRICS <strong>100</strong><strong>563</strong><strong>825</strong><strong>5.295</strong> -->
 
 <p align="center">
 <a href="https://joao-github-dashboard.joaosilva42333.chatgpt.site">
-<img src="https://raw.githubusercontent.com/juniordev830/juniordev830/main/assets/contribuicoes-diarias.svg?v=5fd20dfcb16a" width="1040" alt="Painel unificado de contribuições, evolução diária, intensidade e projetos em destaque."/>
+<img src="https://raw.githubusercontent.com/juniordev830/juniordev830/main/assets/contribuicoes-diarias.svg?v=547a62c36c98" width="1040" alt="Painel unificado de contribuições, evolução diária, intensidade e projetos em destaque."/>
 </a>
 </p>
 
@@ -68,7 +68,7 @@
   <h2>Portfólio de Projetos</h2>
   <p><sub>Visão executiva de estágio técnico, validação e últimas movimentações dos repositórios.</sub></p>
   <a href="docs/ANDAMENTO_DOS_PROJETOS.md">
-    <img src="https://raw.githubusercontent.com/juniordev830/juniordev830/main/assets/portfolio-andamento.svg?v=73cc9d61f166" width="100%" alt="Panorama tecnico de todos os repositorios"/>
+    <img src="https://raw.githubusercontent.com/juniordev830/juniordev830/main/assets/portfolio-andamento.svg?v=41a51643d45a" width="100%" alt="Panorama tecnico de todos os repositorios"/>
   </a>
   <p><a href="docs/ANDAMENTO_DOS_PROJETOS.md"><strong>Consultar detalhes dos projetos</strong></a></p>
 </div>
@@ -77,13 +77,9 @@
 
 <!-- REVERSE-ENGINEERING:START -->
 
-## Engenharia Reversa — Documentação Técnica dos Projetos
+## Engenharia reversa e portfólio técnico
 
-Catálogo técnico dos 100 repositórios, com descrição de objetivos, arquitetura declarada, funcionalidades, tecnologias, execução e limitações. As 98 fichas públicas estão organizadas em sete partes, com mapas de código vinculados; os dois projetos privados têm documentação interna separada.
-
-**[Explorar a documentação técnica dos projetos →](docs/engenharia-reversa/README.md)**
-
-<sub>Levantamento inicial com READMEs, árvores Git e leitura amostral de código; revisão integral e testes permanecem pendentes.</sub>
+O [catálogo de projetos](docs/PORTFOLIO.md) organiza o portfólio por área e reúne os links para os guias de código. O [guia do perfil](docs/ENGENHARIA_REVERSA.md) explica a atualização dos painéis.
 
 <!-- REVERSE-ENGINEERING:END -->
 
