@@ -75,6 +75,14 @@
 
 <!-- PORTFOLIO-STATUS:END -->
 
+<!-- REVERSE-ENGINEERING:START -->
+
+## Engenharia reversa e portfólio técnico
+
+O [catálogo de projetos](docs/PORTFOLIO.md) organiza o portfólio por área e reúne os links para os guias de código. O [guia do perfil](docs/ENGENHARIA_REVERSA.md) explica a atualização dos painéis.
+
+<!-- REVERSE-ENGINEERING:END -->
+
 <!-- PROJECT-MAP:START -->
 
 <div align="center">
