@@ -4,15 +4,15 @@
   "login": "juniordev830",
   "timezone": "America/Fortaleza",
   "calendar_date": "2026-11-30",
-  "today": 0,
+  "today": 102,
   "yesterday": 35,
-  "last_7_days": 1150,
-  "last_12_months": 5747,
+  "last_7_days": 1269,
+  "last_12_months": 5900,
   "daily_goal": 250,
   "goal_progress": {
-    "remaining_today": 250,
+    "remaining_today": 148,
     "reached_today": false,
-    "percent_today": 0.0
+    "percent_today": 40.8
   },
   "last_14_days": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "date": "2026-11-22",
-      "contributions": 127
+      "contributions": 161
     },
     {
       "date": "2026-11-23",
@@ -45,15 +45,15 @@
     },
     {
       "date": "2026-11-24",
-      "contributions": 60
+      "contributions": 68
     },
     {
       "date": "2026-11-25",
-      "contributions": 34
+      "contributions": 44
     },
     {
       "date": "2026-11-26",
-      "contributions": 1
+      "contributions": 2
     },
     {
       "date": "2026-11-27",
@@ -61,7 +61,7 @@
     },
     {
       "date": "2026-11-28",
-      "contributions": 429
+      "contributions": 427
     },
     {
       "date": "2026-11-29",
@@ -69,7 +69,7 @@
     },
     {
       "date": "2026-11-30",
-      "contributions": 0
+      "contributions": 102
     }
   ]
 }
