@@ -1,4 +1,4 @@
-<!-- PORTFOLIO-SNAPSHOT:v5:2026-12-06T18Z -->
+<!-- PORTFOLIO-SNAPSHOT:v5:2026-12-07T00Z -->
 # Andamento dos projetos
 
 Inventario automatizado a partir da API do GitHub. **Fase nao equivale a percentual de conclusao**; analisa apenas evidencias de arquivos na branch padrao.
@@ -13,21 +13,21 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [acessibilidade-checklist](https://github.com/juniordev830/acessibilidade-checklist) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [achados-perdidos](https://github.com/juniordev830/achados-perdidos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-03 |
 | [adc-de-fuc-ebd](https://github.com/juniordev830/adc-de-fuc-ebd) | Acesso restrito | N/D | N/D | N/D | N/D | N/D | Indisponivel |
-| [agenda-servicos](https://github.com/juniordev830/agenda-servicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
+| [agenda-servicos](https://github.com/juniordev830/agenda-servicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-07 |
 | [ai-incident-analyzer](https://github.com/juniordev830/ai-incident-analyzer) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [ai-service-python](https://github.com/juniordev830/ai-service-python) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
-| [airport-control-mini](https://github.com/juniordev830/airport-control-mini) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-11-28 |
+| [airport-control-mini](https://github.com/juniordev830/airport-control-mini) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [api-test-studio](https://github.com/juniordev830/api-test-studio) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-11-30 |
-| [arduino-lab](https://github.com/juniordev830/arduino-lab) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-11-28 |
+| [arduino-lab](https://github.com/juniordev830/arduino-lab) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [atlas-biblico-digital](https://github.com/juniordev830/atlas-biblico-digital) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [auth-service-go](https://github.com/juniordev830/auth-service-go) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-03 |
 | [auxiliar-NF-pj](https://github.com/juniordev830/auxiliar-NF-pj) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [biblia-plano-de-leitura](https://github.com/juniordev830/biblia-plano-de-leitura) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [bike-care](https://github.com/juniordev830/bike-care) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
-| [caderno-offline](https://github.com/juniordev830/caderno-offline) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
+| [caderno-offline](https://github.com/juniordev830/caderno-offline) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-07 |
 | [candidaturas-tracker](https://github.com/juniordev830/candidaturas-tracker) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-03 |
 | [catalogo-comentarios-biblicos](https://github.com/juniordev830/catalogo-comentarios-biblicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
-| [catalogo-municipios](https://github.com/juniordev830/catalogo-municipios) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
+| [catalogo-municipios](https://github.com/juniordev830/catalogo-municipios) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-07 |
 | [cifras-transpositor](https://github.com/juniordev830/cifras-transpositor) | Implementacao | Sim | — | Sim | Aprovada | Sim | 2026-12-04 |
 | [codax-assirtende-engenharia-ia-](https://github.com/juniordev830/codax-assirtende-engenharia-ia-) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
 | [code-security-scanner](https://github.com/juniordev830/code-security-scanner) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
@@ -44,7 +44,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [diario-devocional](https://github.com/juniordev830/diario-devocional) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [diario-leitura](https://github.com/juniordev830/diario-leitura) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [distributed-task-queue](https://github.com/juniordev830/distributed-task-queue) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
-| [divide-viagem](https://github.com/juniordev830/divide-viagem) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
+| [divide-viagem](https://github.com/juniordev830/divide-viagem) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-07 |
 | [documentos-validade](https://github.com/juniordev830/documentos-validade) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
 | [ebd-jovens-planner](https://github.com/juniordev830/ebd-jovens-planner) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [ebd-planejador](https://github.com/juniordev830/ebd-planejador) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
@@ -52,13 +52,13 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [ensaio-tempo-sermao](https://github.com/juniordev830/ensaio-tempo-sermao) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [entregas-rotas-por-turno](https://github.com/juniordev830/entregas-rotas-por-turno) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [esboco-pregacao-expositiva](https://github.com/juniordev830/esboco-pregacao-expositiva) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
-| [escala-equipes](https://github.com/juniordev830/escala-equipes) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
+| [escala-equipes](https://github.com/juniordev830/escala-equipes) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-07 |
 | [estacionamento-ultima-milha](https://github.com/juniordev830/estacionamento-ultima-milha) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-03 |
 | [estoque-rastreavel](https://github.com/juniordev830/estoque-rastreavel) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
 | [estudo-biblico-paralelos](https://github.com/juniordev830/estudo-biblico-paralelos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [estudo-pericopes-biblicas](https://github.com/juniordev830/estudo-pericopes-biblicas) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [feature-flags-service](https://github.com/juniordev830/feature-flags-service) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
-| [fichamento-comentario-biblico](https://github.com/juniordev830/fichamento-comentario-biblico) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-03 |
+| [fichamento-comentario-biblico](https://github.com/juniordev830/fichamento-comentario-biblico) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [fila-atendimento](https://github.com/juniordev830/fila-atendimento) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [food-intelligence-](https://github.com/juniordev830/food-intelligence-) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [Francis-Tour-Legends](https://github.com/juniordev830/Francis-Tour-Legends) | Estruturacao | — | — | — | — | Sim | 2026-12-04 |
@@ -66,7 +66,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [grego-hebraico-biblico](https://github.com/juniordev830/grego-hebraico-biblico) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [helpdesk-suporte](https://github.com/juniordev830/helpdesk-suporte) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
 | [ilustracoes-para-pregacao](https://github.com/juniordev830/ilustracoes-para-pregacao) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
-| [infrastructure-as-code-lab](https://github.com/juniordev830/infrastructure-as-code-lab) | Implementacao | Sim | — | Sim | Aprovada | Sim | 2026-11-28 |
+| [infrastructure-as-code-lab](https://github.com/juniordev830/infrastructure-as-code-lab) | Implementacao | Sim | — | Sim | Aprovada | Sim | 2026-12-06 |
 | [juniordev830](https://github.com/juniordev830/juniordev830) | Validacao automatizada | Sim | Sim | Sim | Em andamento | Sim | 2026-12-06 |
 | [laboratorio-hermeneutica](https://github.com/juniordev830/laboratorio-hermeneutica) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [mapa-acessibilidade-urbana](https://github.com/juniordev830/mapa-acessibilidade-urbana) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
@@ -80,7 +80,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [panorama-biblico-interativo](https://github.com/juniordev830/panorama-biblico-interativo) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [payment-service-java](https://github.com/juniordev830/payment-service-java) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [physics-lab-playground](https://github.com/juniordev830/physics-lab-playground) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
-| [pixel-farm-seasons](https://github.com/juniordev830/pixel-farm-seasons) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-11-30 |
+| [pixel-farm-seasons](https://github.com/juniordev830/pixel-farm-seasons) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 | [plataforma-de-recrutamento](https://github.com/juniordev830/plataforma-de-recrutamento) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [puzzle-adventure-ts](https://github.com/juniordev830/puzzle-adventure-ts) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [quiz-biblico-interativo](https://github.com/juniordev830/quiz-biblico-interativo) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
@@ -108,7 +108,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [transporte-multimodal-natal](https://github.com/juniordev830/transporte-multimodal-natal) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [trilhas-locais](https://github.com/juniordev830/trilhas-locais) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-05 |
 | [voluntariado-hub](https://github.com/juniordev830/voluntariado-hub) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
-| [web-dashboard-ts](https://github.com/juniordev830/web-dashboard-ts) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
+| [web-dashboard-ts](https://github.com/juniordev830/web-dashboard-ts) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-06 |
 
 ## Metodologia
 
