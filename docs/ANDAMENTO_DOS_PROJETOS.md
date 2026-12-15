@@ -13,7 +13,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [acessibilidade-checklist](https://github.com/juniordev830/acessibilidade-checklist) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-14 |
 | [achados-perdidos](https://github.com/juniordev830/achados-perdidos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
 | [adc-de-fuc-ebd](https://github.com/juniordev830/adc-de-fuc-ebd) | Acesso restrito | N/D | N/D | N/D | N/D | N/D | Indisponivel |
-| [agenda-servicos](https://github.com/juniordev830/agenda-servicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-14 |
+| [agenda-servicos](https://github.com/juniordev830/agenda-servicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [ai-incident-analyzer](https://github.com/juniordev830/ai-incident-analyzer) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-08 |
 | [ai-service-python](https://github.com/juniordev830/ai-service-python) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-09 |
 | [airport-control-mini](https://github.com/juniordev830/airport-control-mini) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-08 |
@@ -28,7 +28,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [caderno-offline](https://github.com/juniordev830/caderno-offline) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [candidaturas-tracker](https://github.com/juniordev830/candidaturas-tracker) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-14 |
 | [catalogo-comentarios-biblicos](https://github.com/juniordev830/catalogo-comentarios-biblicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-14 |
-| [catalogo-municipios](https://github.com/juniordev830/catalogo-municipios) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-14 |
+| [catalogo-municipios](https://github.com/juniordev830/catalogo-municipios) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [cifras-transpositor](https://github.com/juniordev830/cifras-transpositor) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-14 |
 | [codax-assirtende-engenharia-ia-](https://github.com/juniordev830/codax-assirtende-engenharia-ia-) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-08 |
 | [code-security-scanner](https://github.com/juniordev830/code-security-scanner) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
