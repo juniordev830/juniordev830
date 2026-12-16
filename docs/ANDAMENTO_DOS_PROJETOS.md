@@ -73,10 +73,10 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [mapa-ocorrencias-transito](https://github.com/juniordev830/mapa-ocorrencias-transito) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-14 |
 | [matriz-interpretacoes-biblicas](https://github.com/juniordev830/matriz-interpretacoes-biblicas) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [mobilidade-rotas-rn](https://github.com/juniordev830/mobilidade-rotas-rn) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
-| [observability-platform](https://github.com/juniordev830/observability-platform) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
+| [observability-platform](https://github.com/juniordev830/observability-platform) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [oficina-digital](https://github.com/juniordev830/oficina-digital) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [orcamento-freelancer](https://github.com/juniordev830/orcamento-freelancer) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
-| [order-service-csharp](https://github.com/juniordev830/order-service-csharp) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
+| [order-service-csharp](https://github.com/juniordev830/order-service-csharp) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [panorama-biblico-interativo](https://github.com/juniordev830/panorama-biblico-interativo) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [payment-service-java](https://github.com/juniordev830/payment-service-java) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [physics-lab-playground](https://github.com/juniordev830/physics-lab-playground) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-12 |
@@ -102,7 +102,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [submarine-abyss](https://github.com/juniordev830/submarine-abyss) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-04 |
 | [temas-e-contexto-biblico](https://github.com/juniordev830/temas-e-contexto-biblico) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [tiny-theme-park](https://github.com/juniordev830/tiny-theme-park) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-12 |
-| [train-logistics-puzzle](https://github.com/juniordev830/train-logistics-puzzle) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
+| [train-logistics-puzzle](https://github.com/juniordev830/train-logistics-puzzle) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [transito-google-routes-rn](https://github.com/juniordev830/transito-google-routes-rn) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-10 |
 | [transito-horarios-rn](https://github.com/juniordev830/transito-horarios-rn) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
 | [transporte-multimodal-natal](https://github.com/juniordev830/transporte-multimodal-natal) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
