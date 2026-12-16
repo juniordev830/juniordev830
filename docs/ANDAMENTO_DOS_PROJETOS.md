@@ -53,7 +53,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [ensaio-tempo-sermao](https://github.com/juniordev830/ensaio-tempo-sermao) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [entregas-rotas-por-turno](https://github.com/juniordev830/entregas-rotas-por-turno) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [esboco-pregacao-expositiva](https://github.com/juniordev830/esboco-pregacao-expositiva) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
-| [escala-equipes](https://github.com/juniordev830/escala-equipes) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
+| [escala-equipes](https://github.com/juniordev830/escala-equipes) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [estacionamento-ultima-milha](https://github.com/juniordev830/estacionamento-ultima-milha) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [estoque-rastreavel](https://github.com/juniordev830/estoque-rastreavel) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [estudo-biblico-paralelos](https://github.com/juniordev830/estudo-biblico-paralelos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
@@ -83,7 +83,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [pixel-farm-seasons](https://github.com/juniordev830/pixel-farm-seasons) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-07 |
 | [plataforma-de-recrutamento](https://github.com/juniordev830/plataforma-de-recrutamento) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
 | [puzzle-adventure-ts](https://github.com/juniordev830/puzzle-adventure-ts) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-14 |
-| [quiz-biblico-interativo](https://github.com/juniordev830/quiz-biblico-interativo) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
+| [quiz-biblico-interativo](https://github.com/juniordev830/quiz-biblico-interativo) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [quiz-sala](https://github.com/juniordev830/quiz-sala) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [rally-dunas-rn](https://github.com/juniordev830/rally-dunas-rn) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-09 |
 | [referencias-cruzadas-biblia](https://github.com/juniordev830/referencias-cruzadas-biblia) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
