@@ -49,7 +49,7 @@
 <rect x="918" y="120" width="45" height="43" rx="10" fill="#193046" stroke="#264b63"/>
 <circle cx="940" cy="141" r="9" fill="none" stroke="#45c0a8" stroke-width="3"/>
 <text x="974" y="130" fill="#c1d2de" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="700">COM PIPELINES</text>
-<text x="974" y="164" fill="#f2f6fb" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700">97</text>
+<text x="974" y="164" fill="#f2f6fb" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700">98</text>
 <text x="920" y="195" fill="#90a9ba" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="400">workflows detectados</text>
 <rect x="1069" y="185" width="27" height="3" rx="1" fill="#45c0a8" stroke="#45c0a8"/>
 <rect x="24" y="232" width="448" height="317" rx="12" fill="url(#navy)" stroke="#2d4355"/>
@@ -124,13 +124,13 @@
 <text x="678" y="598" fill="#f0f6fb" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">Últimas movimentações</text>
 <text x="678" y="619" fill="#98b1c2" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400">Projetos ordenados pela última atualização</text>
 <line x1="678" y1="632" x2="1076" y2="632" stroke="#294050" opacity="1"/>
-<text x="676" y="660" fill="#d9e7ef" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">fichamento-comentario-biblico</text>
+<text x="676" y="660" fill="#d9e7ef" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">diario-devocional</text>
 <text x="1070" y="660" fill="#81a6bc" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end">16/12</text>
 <line x1="677" y1="669" x2="1072" y2="669" stroke="#284354" opacity="1"/>
-<text x="676" y="693" fill="#d9e7ef" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">acessibilidade-checklist</text>
+<text x="676" y="693" fill="#d9e7ef" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">Brasil-Tour-Legends</text>
 <text x="1070" y="693" fill="#81a6bc" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end">16/12</text>
 <line x1="677" y1="702" x2="1072" y2="702" stroke="#284354" opacity="1"/>
-<text x="676" y="726" fill="#d9e7ef" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">catalogo-municipios</text>
+<text x="676" y="726" fill="#d9e7ef" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">voluntariado-hub</text>
 <text x="1070" y="726" fill="#81a6bc" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="400" text-anchor="end">16/12</text>
 <line x1="677" y1="735" x2="1072" y2="735" stroke="#284354" opacity="1"/>
 <text x="676" y="759" fill="#d9e7ef" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700">juniordev830</text>
