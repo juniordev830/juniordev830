@@ -14,9 +14,9 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [achados-perdidos](https://github.com/juniordev830/achados-perdidos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
 | [adc-de-fuc-ebd](https://github.com/juniordev830/adc-de-fuc-ebd) | Acesso restrito | N/D | N/D | N/D | N/D | N/D | Indisponivel |
 | [agenda-servicos](https://github.com/juniordev830/agenda-servicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
-| [ai-incident-analyzer](https://github.com/juniordev830/ai-incident-analyzer) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-08 |
+| [ai-incident-analyzer](https://github.com/juniordev830/ai-incident-analyzer) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [ai-service-python](https://github.com/juniordev830/ai-service-python) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-09 |
-| [airport-control-mini](https://github.com/juniordev830/airport-control-mini) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-08 |
+| [airport-control-mini](https://github.com/juniordev830/airport-control-mini) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [api-test-studio](https://github.com/juniordev830/api-test-studio) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-09 |
 | [arduino-lab](https://github.com/juniordev830/arduino-lab) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-10 |
 | [atlas-biblico-digital](https://github.com/juniordev830/atlas-biblico-digital) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
@@ -107,7 +107,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [transito-horarios-rn](https://github.com/juniordev830/transito-horarios-rn) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
 | [transporte-multimodal-natal](https://github.com/juniordev830/transporte-multimodal-natal) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [trilhas-locais](https://github.com/juniordev830/trilhas-locais) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
-| [voluntariado-hub](https://github.com/juniordev830/voluntariado-hub) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
+| [voluntariado-hub](https://github.com/juniordev830/voluntariado-hub) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [web-dashboard-ts](https://github.com/juniordev830/web-dashboard-ts) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
 
 ## Metodologia
