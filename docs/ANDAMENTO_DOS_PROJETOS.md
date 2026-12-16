@@ -3,7 +3,7 @@
 
 Inventario automatizado a partir da API do GitHub. **Fase nao equivale a percentual de conclusao**; analisa apenas evidencias de arquivos na branch padrao.
 
-**Projetos catalogados:** 100 | Auditados: 98 | Acesso restrito: 2 | Com codigo: 98 | Com testes: 97 | Com CI: 97 | Com README: 98
+**Projetos catalogados:** 100 | Auditados: 98 | Acesso restrito: 2 | Com codigo: 98 | Com testes: 97 | Com CI: 98 | Com README: 98
 
 As marcacoes significam presenca de arquivos, nao garantem cobertura, testes aprovados ou qualidade. Uma arvore de arquivos truncada e marcada como inspecao parcial.
 
@@ -24,7 +24,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [auxiliar-NF-pj](https://github.com/juniordev830/auxiliar-NF-pj) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
 | [biblia-plano-de-leitura](https://github.com/juniordev830/biblia-plano-de-leitura) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [bike-care](https://github.com/juniordev830/bike-care) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
-| [Brasil-Tour-Legends](https://github.com/juniordev830/Brasil-Tour-Legends) | Com testes | Sim | Sim | — | — | Sim | 2026-12-14 |
+| [Brasil-Tour-Legends](https://github.com/juniordev830/Brasil-Tour-Legends) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [caderno-offline](https://github.com/juniordev830/caderno-offline) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [candidaturas-tracker](https://github.com/juniordev830/candidaturas-tracker) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [catalogo-comentarios-biblicos](https://github.com/juniordev830/catalogo-comentarios-biblicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
