@@ -83,6 +83,51 @@ O [catálogo de projetos](docs/PORTFOLIO.md) organiza o portfólio por área e r
 
 <!-- REVERSE-ENGINEERING:END -->
 
+## Mapa da arquitetura do perfil
+
+```mermaid
+flowchart TD
+    subgraph sources["Dados do GitHub"]
+        calendar("Calendário público<br/>github.com")
+        api("Repositórios e CI<br/>api.github.com")
+    end
+    subgraph jobs["Geração e verificação"]
+        action("Rotina do perfil<br/>contribuicoes-diarias.yml")
+        daily("Contribuições<br/>render_daily_contributions.py")
+        portfolio("Andamento<br/>render_portfolio_progress.py")
+        verify("Verificação de consistência<br/>verify_profile_panels.py")
+    end
+    subgraph assets["Dados e painéis versionados"]
+        activity("Histórico e painel<br/>contribuicoes-diarias.json e .svg")
+        status("Resumo e relatório<br/>portfolio-andamento.svg")
+    end
+    subgraph profile["Navegação do perfil"]
+        readme("Perfil e mapa de projetos<br/>README.md")
+    end
+    calendar -->|"fornece histórico"| daily
+    api -->|"fornece evidências"| portfolio
+    action -->|"executa"| daily
+    action -->|"executa"| portfolio
+    action -->|"confere"| verify
+    daily -->|"gera"| activity
+    portfolio -->|"gera"| status
+    verify -.->|"confere os artefatos"| activity
+    verify -.->|"confere os artefatos"| status
+    activity -->|"aparece no"| readme
+    status -->|"aparece no"| readme
+    style sources fill:#dbeafe,stroke:#527496,color:#172438,rx:14,ry:14
+    style jobs fill:#dcf3e6,stroke:#507c68,color:#172438,rx:14,ry:14
+    style assets fill:#ffeddc,stroke:#986e50,color:#172438,rx:14,ry:14
+    style profile fill:#fce3eb,stroke:#9b6174,color:#172438,rx:14,ry:14
+    classDef card fill:#fafcff,stroke:#52667e,color:#172438
+    class calendar,api,action,daily,portfolio,verify,activity,status,readme card
+    linkStyle default stroke:#64748b,stroke-width:2px
+```
+
+- **Geração:** a [rotina do perfil](.github/workflows/contribuicoes-diarias.yml) executa os scripts de [contribuições](scripts/render_daily_contributions.py) e [andamento](scripts/render_portfolio_progress.py). O [verificador](scripts/verify_profile_panels.py) confere a consistência dos dados e painéis.
+- **Painéis:** o histórico está em [JSON](assets/contribuicoes-diarias.json) e no [painel de contribuições](assets/contribuicoes-diarias.svg). O [painel de andamento](assets/portfolio-andamento.svg) acompanha o [relatório dos projetos](docs/ANDAMENTO_DOS_PROJETOS.md).
+- **Navegação:** o [catálogo técnico](docs/PORTFOLIO.md) leva aos projetos e seus guias. Um exemplo é o [mapa do Brazil Cycling Legends](https://github.com/juniordev830/Brasil-Tour-Legends#arquitetura-em-um-mapa).
+
 <!-- PROJECT-MAP:START -->
 
 <div align="center">
