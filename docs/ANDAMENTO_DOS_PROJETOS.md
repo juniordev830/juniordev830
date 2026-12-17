@@ -75,7 +75,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [mobilidade-rotas-rn](https://github.com/juniordev830/mobilidade-rotas-rn) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [observability-platform](https://github.com/juniordev830/observability-platform) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [oficina-digital](https://github.com/juniordev830/oficina-digital) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
-| [orcamento-freelancer](https://github.com/juniordev830/orcamento-freelancer) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
+| [orcamento-freelancer](https://github.com/juniordev830/orcamento-freelancer) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
 | [order-service-csharp](https://github.com/juniordev830/order-service-csharp) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [panorama-biblico-interativo](https://github.com/juniordev830/panorama-biblico-interativo) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [payment-service-java](https://github.com/juniordev830/payment-service-java) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
