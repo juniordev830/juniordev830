@@ -23,7 +23,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [auth-service-go](https://github.com/juniordev830/auth-service-go) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-03 |
 | [auxiliar-NF-pj](https://github.com/juniordev830/auxiliar-NF-pj) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-13 |
 | [biblia-plano-de-leitura](https://github.com/juniordev830/biblia-plano-de-leitura) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
-| [bike-care](https://github.com/juniordev830/bike-care) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
+| [bike-care](https://github.com/juniordev830/bike-care) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
 | [Brasil-Tour-Legends](https://github.com/juniordev830/Brasil-Tour-Legends) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
 | [caderno-offline](https://github.com/juniordev830/caderno-offline) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [candidaturas-tracker](https://github.com/juniordev830/candidaturas-tracker) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
@@ -92,7 +92,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [retro-arcade-cpp](https://github.com/juniordev830/retro-arcade-cpp) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [revisao-espacada](https://github.com/juniordev830/revisao-espacada) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [robot-arena-duel](https://github.com/juniordev830/robot-arena-duel) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-11-28 |
-| [roteiro-grupo-biblico](https://github.com/juniordev830/roteiro-grupo-biblico) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
+| [roteiro-grupo-biblico](https://github.com/juniordev830/roteiro-grupo-biblico) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
 | [rpg-quest-python](https://github.com/juniordev830/rpg-quest-python) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
 | [secure-api-gateway](https://github.com/juniordev830/secure-api-gateway) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-03 |
 | [series-de-pregacao](https://github.com/juniordev830/series-de-pregacao) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
