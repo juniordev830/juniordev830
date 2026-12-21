@@ -1,4 +1,4 @@
-<!-- PORTFOLIO-SNAPSHOT:v5:2026-12-20T18Z -->
+<!-- PORTFOLIO-SNAPSHOT:v5:2026-12-21T00Z -->
 # Andamento dos projetos
 
 Inventario automatizado a partir da API do GitHub. **Fase nao equivale a percentual de conclusao**; analisa apenas evidencias de arquivos na branch padrao.
@@ -27,7 +27,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [Brasil-Tour-Legends](https://github.com/juniordev830/Brasil-Tour-Legends) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
 | [caderno-offline](https://github.com/juniordev830/caderno-offline) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [candidaturas-tracker](https://github.com/juniordev830/candidaturas-tracker) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
-| [catalogo-comentarios-biblicos](https://github.com/juniordev830/catalogo-comentarios-biblicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
+| [catalogo-comentarios-biblicos](https://github.com/juniordev830/catalogo-comentarios-biblicos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-20 |
 | [catalogo-municipios](https://github.com/juniordev830/catalogo-municipios) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [cifras-transpositor](https://github.com/juniordev830/cifras-transpositor) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [codax-assirtende-engenharia-ia-](https://github.com/juniordev830/codax-assirtende-engenharia-ia-) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-15 |
@@ -51,27 +51,27 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [ebd-planejador](https://github.com/juniordev830/ebd-planejador) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [empresta-comunidade](https://github.com/juniordev830/empresta-comunidade) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [ensaio-tempo-sermao](https://github.com/juniordev830/ensaio-tempo-sermao) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
-| [entregas-rotas-por-turno](https://github.com/juniordev830/entregas-rotas-por-turno) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
+| [entregas-rotas-por-turno](https://github.com/juniordev830/entregas-rotas-por-turno) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-20 |
 | [esboco-pregacao-expositiva](https://github.com/juniordev830/esboco-pregacao-expositiva) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [escala-equipes](https://github.com/juniordev830/escala-equipes) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
 | [estacionamento-ultima-milha](https://github.com/juniordev830/estacionamento-ultima-milha) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [estoque-rastreavel](https://github.com/juniordev830/estoque-rastreavel) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [estudo-biblico-paralelos](https://github.com/juniordev830/estudo-biblico-paralelos) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
-| [estudo-pericopes-biblicas](https://github.com/juniordev830/estudo-pericopes-biblicas) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
+| [estudo-pericopes-biblicas](https://github.com/juniordev830/estudo-pericopes-biblicas) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-21 |
 | [feature-flags-service](https://github.com/juniordev830/feature-flags-service) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
-| [fichamento-comentario-biblico](https://github.com/juniordev830/fichamento-comentario-biblico) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
+| [fichamento-comentario-biblico](https://github.com/juniordev830/fichamento-comentario-biblico) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-21 |
 | [fila-atendimento](https://github.com/juniordev830/fila-atendimento) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
 | [food-intelligence-](https://github.com/juniordev830/food-intelligence-) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [garantias-compras](https://github.com/juniordev830/garantias-compras) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [grego-hebraico-biblico](https://github.com/juniordev830/grego-hebraico-biblico) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [helpdesk-suporte](https://github.com/juniordev830/helpdesk-suporte) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
-| [ilustracoes-para-pregacao](https://github.com/juniordev830/ilustracoes-para-pregacao) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
+| [ilustracoes-para-pregacao](https://github.com/juniordev830/ilustracoes-para-pregacao) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-20 |
 | [infrastructure-as-code-lab](https://github.com/juniordev830/infrastructure-as-code-lab) | Implementacao | Sim | — | Sim | Aprovada | Sim | 2026-12-09 |
 | [juniordev830](https://github.com/juniordev830/juniordev830) | Validacao automatizada | Sim | Sim | Sim | Em andamento | Sim | 2026-12-20 |
 | [laboratorio-hermeneutica](https://github.com/juniordev830/laboratorio-hermeneutica) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [mapa-acessibilidade-urbana](https://github.com/juniordev830/mapa-acessibilidade-urbana) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [mapa-ocorrencias-transito](https://github.com/juniordev830/mapa-ocorrencias-transito) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
-| [matriz-interpretacoes-biblicas](https://github.com/juniordev830/matriz-interpretacoes-biblicas) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
+| [matriz-interpretacoes-biblicas](https://github.com/juniordev830/matriz-interpretacoes-biblicas) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-21 |
 | [mobilidade-rotas-rn](https://github.com/juniordev830/mobilidade-rotas-rn) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [observability-platform](https://github.com/juniordev830/observability-platform) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [oficina-digital](https://github.com/juniordev830/oficina-digital) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
@@ -105,7 +105,7 @@ As marcacoes significam presenca de arquivos, nao garantem cobertura, testes apr
 | [train-logistics-puzzle](https://github.com/juniordev830/train-logistics-puzzle) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [transito-google-routes-rn](https://github.com/juniordev830/transito-google-routes-rn) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [transito-horarios-rn](https://github.com/juniordev830/transito-horarios-rn) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
-| [transporte-multimodal-natal](https://github.com/juniordev830/transporte-multimodal-natal) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-16 |
+| [transporte-multimodal-natal](https://github.com/juniordev830/transporte-multimodal-natal) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-20 |
 | [trilhas-locais](https://github.com/juniordev830/trilhas-locais) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
 | [voluntariado-hub](https://github.com/juniordev830/voluntariado-hub) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-17 |
 | [web-dashboard-ts](https://github.com/juniordev830/web-dashboard-ts) | Validacao automatizada | Sim | Sim | Sim | Aprovada | Sim | 2026-12-18 |
