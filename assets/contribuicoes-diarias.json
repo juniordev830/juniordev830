@@ -4,15 +4,15 @@
   "login": "juniordev830",
   "timezone": "America/Fortaleza",
   "calendar_date": "2026-12-23",
-  "today": 1,
+  "today": 62,
   "yesterday": 0,
-  "last_7_days": 438,
-  "last_12_months": 9963,
+  "last_7_days": 518,
+  "last_12_months": 10043,
   "daily_goal": 250,
   "goal_progress": {
-    "remaining_today": 249,
+    "remaining_today": 188,
     "reached_today": false,
-    "percent_today": 0.4
+    "percent_today": 24.8
   },
   "last_14_days": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "date": "2026-12-18",
-      "contributions": 130
+      "contributions": 149
     },
     {
       "date": "2026-12-19",
@@ -69,7 +69,7 @@
     },
     {
       "date": "2026-12-23",
-      "contributions": 1
+      "contributions": 62
     }
   ]
 }
