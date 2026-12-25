@@ -4,15 +4,15 @@
   "login": "juniordev830",
   "timezone": "America/Fortaleza",
   "calendar_date": "2026-12-24",
-  "today": 338,
+  "today": 410,
   "yesterday": 80,
-  "last_7_days": 631,
-  "last_12_months": 10401,
+  "last_7_days": 703,
+  "last_12_months": 10473,
   "daily_goal": 250,
   "goal_progress": {
     "remaining_today": 0,
     "reached_today": true,
-    "percent_today": 135.2
+    "percent_today": 164.0
   },
   "last_14_days": [
     {
@@ -69,7 +69,7 @@
     },
     {
       "date": "2026-12-24",
-      "contributions": 338
+      "contributions": 410
     }
   ]
 }
