@@ -9,24 +9,24 @@
 <text x="1000.00" y="70.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="end">12/12 — 25/12/2026</text>
 <line x1="40" y1="91" x2="1000" y2="91" stroke="#353d45"/>
 <text x="40.00" y="124.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Hoje</text>
-<text x="40.00" y="159.00" fill="#d8dde1" font-size="30" font-weight="600" text-anchor="start">217</text>
+<text x="40.00" y="159.00" fill="#d8dde1" font-size="30" font-weight="600" text-anchor="start">307</text>
 <text x="40.00" y="182.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="start">Dia atual parcial</text>
 <line x1="268" y1="117" x2="268" y2="179" stroke="#343b42"/>
 <text x="288.00" y="124.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Últimos 7 dias</text>
-<text x="288.00" y="159.00" fill="#d8dde1" font-size="30" font-weight="600" text-anchor="start">865</text>
+<text x="288.00" y="159.00" fill="#d8dde1" font-size="30" font-weight="600" text-anchor="start">955</text>
 <text x="288.00" y="182.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="start">Contribuições</text>
 <line x1="516" y1="117" x2="516" y2="179" stroke="#343b42"/>
 <text x="536.00" y="124.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Últimos 12 meses</text>
-<text x="536.00" y="159.00" fill="#d8dde1" font-size="30" font-weight="600" text-anchor="start">10.851</text>
+<text x="536.00" y="159.00" fill="#d8dde1" font-size="30" font-weight="600" text-anchor="start">10.941</text>
 <text x="536.00" y="182.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="start">Total do calendário</text>
 <line x1="764" y1="117" x2="764" y2="179" stroke="#343b42"/>
 <text x="784.00" y="124.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Meta diária</text>
-<text x="784.00" y="159.00" fill="#d8dde1" font-size="30" font-weight="600" text-anchor="start">87%</text>
+<text x="784.00" y="159.00" fill="#d8dde1" font-size="30" font-weight="600" text-anchor="start">123%</text>
 <text x="784.00" y="182.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="start">Referência: 250/dia</text>
 <line x1="40" y1="204" x2="1000" y2="204" stroke="#353d45"/>
 <text x="40.00" y="238.00" fill="#d8dde1" font-size="15" font-weight="600" text-anchor="start">Contribuições diárias</text>
 <text x="40.00" y="260.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="start">Últimos 14 dias</text>
-<text x="1000.00" y="238.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="end">Média (7 dias): 123,6</text>
+<text x="1000.00" y="238.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="end">Média (7 dias): 136,4</text>
 <text x="1000.00" y="260.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="end">Linha tracejada · meta de 250/dia</text>
 <line x1="78" y1="430" x2="1000" y2="430" stroke="#30383f"/>
 <text x="65.00" y="434.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">0</text>
@@ -87,35 +87,35 @@
 <rect x="886.21" y="313.01" width="30.00" height="116.99" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
 <text x="901.21" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">24/12</text>
 </g>
-<g data-date="2026-12-25" data-count="217"><title>25/12/2026: 217 contribuições</title>
-<rect x="952.07" y="379.73" width="30.00" height="50.27" rx="3" fill="#a3b9ac" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="967.07" y="369.73" fill="#d8dde1" font-size="10" font-weight="600" text-anchor="middle">217</text>
+<g data-date="2026-12-25" data-count="307"><title>25/12/2026: 307 contribuições</title>
+<rect x="952.07" y="358.88" width="30.00" height="71.12" rx="3" fill="#a3b9ac" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="967.07" y="348.88" fill="#d8dde1" font-size="10" font-weight="600" text-anchor="middle">307</text>
 <text x="967.07" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">25/12</text>
 </g>
 <line x1="40" y1="480" x2="1000" y2="480" stroke="#353d45"/>
 <text x="40.00" y="514.00" fill="#d8dde1" font-size="15" font-weight="600" text-anchor="start">Evolução acumulada</text>
-<text x="40.00" y="536.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="start">Total: 3.604 · média em 14 dias: 257,4</text>
+<text x="40.00" y="536.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="start">Total: 3.694 · média em 14 dias: 263,9</text>
 <line x1="82" y1="658" x2="621" y2="658" stroke="#30383f"/>
 <text x="70.00" y="661.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">0</text>
 <line x1="82" y1="563" x2="621" y2="563" stroke="#30383f"/>
-<text x="70.00" y="566.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">3.604</text>
-<polyline points="82.00,651.49 123.46,639.81 164.92,626.76 206.38,612.08 247.85,596.79 289.31,590.26 330.77,585.80 372.23,585.75 413.69,585.51 455.15,584.14 496.62,584.14 538.08,582.03 579.54,568.72 621.00,563.00" fill="none" stroke="#a6b7bd" stroke-width="2" stroke-linejoin="round"/>
-<circle cx="82.00" cy="651.49" r="2" fill="#adbec3" data-cumulative="247"/>
+<text x="70.00" y="566.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">3.694</text>
+<polyline points="82.00,651.65 123.46,640.26 164.92,627.52 206.38,613.20 247.85,598.28 289.31,591.91 330.77,587.56 372.23,587.51 413.69,587.28 455.15,585.94 496.62,585.94 538.08,583.88 579.54,570.90 621.00,563.00" fill="none" stroke="#a6b7bd" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="82.00" cy="651.65" r="2" fill="#adbec3" data-cumulative="247"/>
 <text x="82.00" y="681.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">12/12</text>
-<circle cx="123.46" cy="639.81" r="2" fill="#adbec3" data-cumulative="690"/>
-<circle cx="164.92" cy="626.76" r="2" fill="#adbec3" data-cumulative="1185"/>
-<circle cx="206.38" cy="612.08" r="2" fill="#adbec3" data-cumulative="1742"/>
-<circle cx="247.85" cy="596.79" r="2" fill="#adbec3" data-cumulative="2322"/>
-<circle cx="289.31" cy="590.26" r="2" fill="#adbec3" data-cumulative="2570"/>
-<circle cx="330.77" cy="585.80" r="2" fill="#adbec3" data-cumulative="2739"/>
+<circle cx="123.46" cy="640.26" r="2" fill="#adbec3" data-cumulative="690"/>
+<circle cx="164.92" cy="627.52" r="2" fill="#adbec3" data-cumulative="1185"/>
+<circle cx="206.38" cy="613.20" r="2" fill="#adbec3" data-cumulative="1742"/>
+<circle cx="247.85" cy="598.28" r="2" fill="#adbec3" data-cumulative="2322"/>
+<circle cx="289.31" cy="591.91" r="2" fill="#adbec3" data-cumulative="2570"/>
+<circle cx="330.77" cy="587.56" r="2" fill="#adbec3" data-cumulative="2739"/>
 <text x="330.77" y="681.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">18/12</text>
-<circle cx="372.23" cy="585.75" r="2" fill="#adbec3" data-cumulative="2741"/>
-<circle cx="413.69" cy="585.51" r="2" fill="#adbec3" data-cumulative="2750"/>
-<circle cx="455.15" cy="584.14" r="2" fill="#adbec3" data-cumulative="2802"/>
-<circle cx="496.62" cy="584.14" r="2" fill="#adbec3" data-cumulative="2802"/>
-<circle cx="538.08" cy="582.03" r="2" fill="#adbec3" data-cumulative="2882"/>
-<circle cx="579.54" cy="568.72" r="2" fill="#adbec3" data-cumulative="3387"/>
-<circle cx="621.00" cy="563.00" r="2" fill="#adbec3" data-cumulative="3604"/>
+<circle cx="372.23" cy="587.51" r="2" fill="#adbec3" data-cumulative="2741"/>
+<circle cx="413.69" cy="587.28" r="2" fill="#adbec3" data-cumulative="2750"/>
+<circle cx="455.15" cy="585.94" r="2" fill="#adbec3" data-cumulative="2802"/>
+<circle cx="496.62" cy="585.94" r="2" fill="#adbec3" data-cumulative="2802"/>
+<circle cx="538.08" cy="583.88" r="2" fill="#adbec3" data-cumulative="2882"/>
+<circle cx="579.54" cy="570.90" r="2" fill="#adbec3" data-cumulative="3387"/>
+<circle cx="621.00" cy="563.00" r="2" fill="#adbec3" data-cumulative="3694"/>
 <text x="621.00" y="681.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">25/12</text>
 <line x1="655" y1="506" x2="655" y2="684" stroke="#343b42"/>
 <text x="687.00" y="514.00" fill="#d8dde1" font-size="15" font-weight="600" text-anchor="start">Resumo do período</text>
@@ -126,11 +126,11 @@
 <text x="687.00" y="623.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Sequência na janela</text>
 <text x="1000.00" y="623.00" fill="#d8dde1" font-size="12" font-weight="600" text-anchor="end">3 dias</text>
 <text x="687.00" y="659.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Variação entre semanas</text>
-<text x="1000.00" y="659.00" fill="#d8dde1" font-size="12" font-weight="600" text-anchor="end">-68,4%</text>
+<text x="1000.00" y="659.00" fill="#d8dde1" font-size="12" font-weight="600" text-anchor="end">-65,1%</text>
 <line x1="40" y1="704" x2="1000" y2="704" stroke="#353d45"/>
 <text x="40.00" y="733.00" fill="#d8dde1" font-size="13" font-weight="600" text-anchor="start">Intensidade por dia</text>
-<g data-summary-values="865,2739">
-<text x="1000.00" y="733.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="end">7 dias recentes: 865 · anteriores: 2.739</text>
+<g data-summary-values="955,2739">
+<text x="1000.00" y="733.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="end">7 dias recentes: 955 · anteriores: 2.739</text>
 </g>
 <text x="66.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">12/12</text>
 <rect x="40.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#5d767b" data-heat-date="2026-12-12" data-heat-count="247"/>
@@ -172,10 +172,10 @@
 <rect x="868.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#7c9896" data-heat-date="2026-12-24" data-heat-count="505"/>
 <text x="894.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">505</text>
 <text x="963.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">25/12</text>
-<rect x="937.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#5d767b" data-heat-date="2026-12-25" data-heat-count="217"/>
-<text x="963.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">217</text>
-<g data-summary-values="5,9">
-<text x="40.00" y="821.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="start">Meta cumprida: 5 de 14 dias · sequência limitada à janela exibida</text>
+<rect x="937.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#5d767b" data-heat-date="2026-12-25" data-heat-count="307"/>
+<text x="963.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">307</text>
+<g data-summary-values="6,8">
+<text x="40.00" y="821.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="start">Meta cumprida: 6 de 14 dias · sequência limitada à janela exibida</text>
 </g>
 <text x="1000.00" y="821.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">25/12/2026 (RN) · intervalo solicitado: 5 min (pode atrasar)</text>
 <line x1="40" y1="852" x2="1000" y2="852" stroke="#353d45"/>
