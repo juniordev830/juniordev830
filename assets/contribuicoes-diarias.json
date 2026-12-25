@@ -3,22 +3,18 @@
   "source": "github-contributions-graphql",
   "login": "juniordev830",
   "timezone": "America/Fortaleza",
-  "calendar_date": "2026-12-24",
-  "today": 428,
-  "yesterday": 80,
-  "last_7_days": 735,
-  "last_12_months": 10510,
+  "calendar_date": "2026-12-25",
+  "today": 74,
+  "yesterday": 505,
+  "last_7_days": 722,
+  "last_12_months": 10708,
   "daily_goal": 250,
   "goal_progress": {
-    "remaining_today": 0,
-    "reached_today": true,
-    "percent_today": 171.2
+    "remaining_today": 176,
+    "reached_today": false,
+    "percent_today": 29.6
   },
   "last_14_days": [
-    {
-      "date": "2026-12-11",
-      "contributions": 4
-    },
     {
       "date": "2026-12-12",
       "contributions": 247
@@ -29,7 +25,7 @@
     },
     {
       "date": "2026-12-14",
-      "contributions": 487
+      "contributions": 495
     },
     {
       "date": "2026-12-15",
@@ -45,7 +41,7 @@
     },
     {
       "date": "2026-12-18",
-      "contributions": 164
+      "contributions": 169
     },
     {
       "date": "2026-12-19",
@@ -69,7 +65,11 @@
     },
     {
       "date": "2026-12-24",
-      "contributions": 428
+      "contributions": 505
+    },
+    {
+      "date": "2026-12-25",
+      "contributions": 74
     }
   ]
 }
