@@ -6,7 +6,7 @@
 <text x="40.00" y="35.00" fill="#a2aab1" font-size="10" font-weight="600" text-anchor="start">VISÃO GERAL  /  GITHUB</text>
 <text x="40.00" y="70.00" fill="#d8dde1" font-size="25" font-weight="600" text-anchor="start">Atividade de desenvolvimento</text>
 <text x="1000.00" y="35.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="end">João Júnior · @juniordev830</text>
-<text x="1000.00" y="70.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="end">15/12 — 28/12/2026</text>
+<text x="1000.00" y="70.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="end">16/12 — 29/12/2026</text>
 <line x1="40" y1="91" x2="1000" y2="91" stroke="#353d45"/>
 <text x="40.00" y="124.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Hoje</text>
 <text x="40.00" y="159.00" fill="#d8dde1" font-size="30" font-weight="600" text-anchor="start">0</text>
@@ -35,148 +35,147 @@
 <line x1="78" y1="291" x2="1000" y2="291" stroke="#30383f"/>
 <text x="65.00" y="295.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">600</text>
 <line x1="78" y1="372.0833333333333" x2="1000" y2="372.0833333333333" stroke="#65716f" stroke-dasharray="4 6"/>
-<g data-date="2026-12-15" data-count="557"><title>15/12/2026: 557 contribuições</title>
-<rect x="95.93" y="300.96" width="30.00" height="129.04" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="110.93" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">15/12</text>
-</g>
 <g data-date="2026-12-16" data-count="580"><title>16/12/2026: 580 contribuições</title>
-<rect x="161.79" y="295.63" width="30.00" height="134.37" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="176.79" y="285.63" fill="#d8dde1" font-size="10" font-weight="600" text-anchor="middle">580</text>
-<text x="176.79" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">16/12</text>
+<rect x="95.93" y="295.63" width="30.00" height="134.37" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="110.93" y="285.63" fill="#d8dde1" font-size="10" font-weight="600" text-anchor="middle">580</text>
+<text x="110.93" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">16/12</text>
 </g>
 <g data-date="2026-12-17" data-count="248"><title>17/12/2026: 248 contribuições</title>
-<rect x="227.64" y="372.55" width="30.00" height="57.45" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="242.64" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">17/12</text>
+<rect x="161.79" y="372.55" width="30.00" height="57.45" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="176.79" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">17/12</text>
 </g>
 <g data-date="2026-12-18" data-count="169"><title>18/12/2026: 169 contribuições</title>
-<rect x="293.50" y="390.85" width="30.00" height="39.15" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="308.50" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">18/12</text>
+<rect x="227.64" y="390.85" width="30.00" height="39.15" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="242.64" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">18/12</text>
 </g>
 <g data-date="2026-12-19" data-count="2"><title>19/12/2026: 2 contribuições</title>
-<rect x="359.36" y="429.54" width="30.00" height="0.46" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="374.36" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">19/12</text>
+<rect x="293.50" y="429.54" width="30.00" height="0.46" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="308.50" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">19/12</text>
 </g>
 <g data-date="2026-12-20" data-count="9"><title>20/12/2026: 9 contribuições</title>
-<rect x="425.21" y="427.92" width="30.00" height="2.08" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="440.21" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">20/12</text>
+<rect x="359.36" y="427.92" width="30.00" height="2.08" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="374.36" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">20/12</text>
 </g>
 <g data-date="2026-12-21" data-count="52"><title>21/12/2026: 52 contribuições</title>
-<rect x="491.07" y="417.95" width="30.00" height="12.05" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="506.07" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">21/12</text>
+<rect x="425.21" y="417.95" width="30.00" height="12.05" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="440.21" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">21/12</text>
 </g>
 <g data-date="2026-12-22" data-count="0"><title>22/12/2026: 0 contribuições</title>
-<text x="571.93" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">22/12</text>
+<text x="506.07" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">22/12</text>
 </g>
 <g data-date="2026-12-23" data-count="80"><title>23/12/2026: 80 contribuições</title>
-<rect x="622.79" y="411.47" width="30.00" height="18.53" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="637.79" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">23/12</text>
+<rect x="556.93" y="411.47" width="30.00" height="18.53" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="571.93" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">23/12</text>
 </g>
 <g data-date="2026-12-24" data-count="505"><title>24/12/2026: 505 contribuições</title>
-<rect x="688.64" y="313.01" width="30.00" height="116.99" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="703.64" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">24/12</text>
+<rect x="622.79" y="313.01" width="30.00" height="116.99" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="637.79" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">24/12</text>
 </g>
 <g data-date="2026-12-25" data-count="383"><title>25/12/2026: 383 contribuições</title>
-<rect x="754.50" y="341.27" width="30.00" height="88.73" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="769.50" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">25/12</text>
+<rect x="688.64" y="341.27" width="30.00" height="88.73" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="703.64" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">25/12</text>
 </g>
 <g data-date="2026-12-26" data-count="417"><title>26/12/2026: 417 contribuições</title>
-<rect x="820.36" y="333.39" width="30.00" height="96.60" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="835.36" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">26/12</text>
+<rect x="754.50" y="333.39" width="30.00" height="96.60" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="769.50" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">26/12</text>
 </g>
 <g data-date="2026-12-27" data-count="331"><title>27/12/2026: 331 contribuições</title>
-<rect x="886.21" y="353.32" width="30.00" height="76.68" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
-<text x="901.21" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">27/12</text>
+<rect x="820.36" y="353.32" width="30.00" height="76.68" rx="3" fill="#8196a4" data-chart-bar="true" data-plot-top="291" data-plot-bottom="430"/>
+<text x="835.36" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">27/12</text>
 </g>
 <g data-date="2026-12-28" data-count="0"><title>28/12/2026: 0 contribuições</title>
+<text x="901.21" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">28/12</text>
+</g>
+<g data-date="2026-12-29" data-count="0"><title>29/12/2026: 0 contribuições</title>
 <text x="967.07" y="420.00" fill="#d8dde1" font-size="10" font-weight="600" text-anchor="middle">0</text>
-<text x="967.07" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">28/12</text>
+<text x="967.07" y="454.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">29/12</text>
 </g>
 <line x1="40" y1="480" x2="1000" y2="480" stroke="#353d45"/>
 <text x="40.00" y="514.00" fill="#d8dde1" font-size="15" font-weight="600" text-anchor="start">Evolução acumulada</text>
-<text x="40.00" y="536.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="start">Total: 3.333 · média em 14 dias: 238,1</text>
+<text x="40.00" y="536.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="start">Total: 2.776 · média em 14 dias: 198,3</text>
 <line x1="82" y1="658" x2="621" y2="658" stroke="#30383f"/>
 <text x="70.00" y="661.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">0</text>
 <line x1="82" y1="563" x2="621" y2="563" stroke="#30383f"/>
-<text x="70.00" y="566.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">3.333</text>
-<polyline points="82.00,642.12 123.46,625.59 164.92,618.52 206.38,613.71 247.85,613.65 289.31,613.39 330.77,611.91 372.23,611.91 413.69,609.63 455.15,595.24 496.62,584.32 538.08,572.43 579.54,563.00 621.00,563.00" fill="none" stroke="#a6b7bd" stroke-width="2" stroke-linejoin="round"/>
-<circle cx="82.00" cy="642.12" r="2" fill="#adbec3" data-cumulative="557"/>
-<text x="82.00" y="681.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">15/12</text>
-<circle cx="123.46" cy="625.59" r="2" fill="#adbec3" data-cumulative="1137"/>
-<circle cx="164.92" cy="618.52" r="2" fill="#adbec3" data-cumulative="1385"/>
-<circle cx="206.38" cy="613.71" r="2" fill="#adbec3" data-cumulative="1554"/>
-<circle cx="247.85" cy="613.65" r="2" fill="#adbec3" data-cumulative="1556"/>
-<circle cx="289.31" cy="613.39" r="2" fill="#adbec3" data-cumulative="1565"/>
-<circle cx="330.77" cy="611.91" r="2" fill="#adbec3" data-cumulative="1617"/>
-<text x="330.77" y="681.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">21/12</text>
-<circle cx="372.23" cy="611.91" r="2" fill="#adbec3" data-cumulative="1617"/>
-<circle cx="413.69" cy="609.63" r="2" fill="#adbec3" data-cumulative="1697"/>
-<circle cx="455.15" cy="595.24" r="2" fill="#adbec3" data-cumulative="2202"/>
-<circle cx="496.62" cy="584.32" r="2" fill="#adbec3" data-cumulative="2585"/>
-<circle cx="538.08" cy="572.43" r="2" fill="#adbec3" data-cumulative="3002"/>
-<circle cx="579.54" cy="563.00" r="2" fill="#adbec3" data-cumulative="3333"/>
-<circle cx="621.00" cy="563.00" r="2" fill="#adbec3" data-cumulative="3333"/>
-<text x="621.00" y="681.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">28/12</text>
+<text x="70.00" y="566.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">2.776</text>
+<polyline points="82.00,638.15 123.46,629.66 164.92,623.88 206.38,623.81 247.85,623.50 289.31,621.72 330.77,621.72 372.23,618.99 413.69,601.70 455.15,588.60 496.62,574.33 538.08,563.00 579.54,563.00 621.00,563.00" fill="none" stroke="#a6b7bd" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="82.00" cy="638.15" r="2" fill="#adbec3" data-cumulative="580"/>
+<text x="82.00" y="681.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">16/12</text>
+<circle cx="123.46" cy="629.66" r="2" fill="#adbec3" data-cumulative="828"/>
+<circle cx="164.92" cy="623.88" r="2" fill="#adbec3" data-cumulative="997"/>
+<circle cx="206.38" cy="623.81" r="2" fill="#adbec3" data-cumulative="999"/>
+<circle cx="247.85" cy="623.50" r="2" fill="#adbec3" data-cumulative="1008"/>
+<circle cx="289.31" cy="621.72" r="2" fill="#adbec3" data-cumulative="1060"/>
+<circle cx="330.77" cy="621.72" r="2" fill="#adbec3" data-cumulative="1060"/>
+<text x="330.77" y="681.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">22/12</text>
+<circle cx="372.23" cy="618.99" r="2" fill="#adbec3" data-cumulative="1140"/>
+<circle cx="413.69" cy="601.70" r="2" fill="#adbec3" data-cumulative="1645"/>
+<circle cx="455.15" cy="588.60" r="2" fill="#adbec3" data-cumulative="2028"/>
+<circle cx="496.62" cy="574.33" r="2" fill="#adbec3" data-cumulative="2445"/>
+<circle cx="538.08" cy="563.00" r="2" fill="#adbec3" data-cumulative="2776"/>
+<circle cx="579.54" cy="563.00" r="2" fill="#adbec3" data-cumulative="2776"/>
+<circle cx="621.00" cy="563.00" r="2" fill="#adbec3" data-cumulative="2776"/>
+<text x="621.00" y="681.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="middle">29/12</text>
 <line x1="655" y1="506" x2="655" y2="684" stroke="#343b42"/>
 <text x="687.00" y="514.00" fill="#d8dde1" font-size="15" font-weight="600" text-anchor="start">Resumo do período</text>
 <text x="687.00" y="551.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Melhor dia</text>
 <text x="1000.00" y="551.00" fill="#d8dde1" font-size="12" font-weight="600" text-anchor="end">580 · 16/12</text>
 <text x="687.00" y="587.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Dias ativos</text>
-<text x="1000.00" y="587.00" fill="#d8dde1" font-size="12" font-weight="600" text-anchor="end">12 de 14</text>
+<text x="1000.00" y="587.00" fill="#d8dde1" font-size="12" font-weight="600" text-anchor="end">11 de 14</text>
 <text x="687.00" y="623.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Sequência na janela</text>
 <text x="1000.00" y="623.00" fill="#d8dde1" font-size="12" font-weight="600" text-anchor="end">0 dias</text>
 <text x="687.00" y="659.00" fill="#a2aab1" font-size="11" font-weight="400" text-anchor="start">Variação entre semanas</text>
-<text x="1000.00" y="659.00" fill="#d8dde1" font-size="12" font-weight="600" text-anchor="end">+6,1%</text>
+<text x="1000.00" y="659.00" fill="#d8dde1" font-size="12" font-weight="600" text-anchor="end">+61,9%</text>
 <line x1="40" y1="704" x2="1000" y2="704" stroke="#353d45"/>
 <text x="40.00" y="733.00" fill="#d8dde1" font-size="13" font-weight="600" text-anchor="start">Intensidade por dia</text>
-<g data-summary-values="1716,1617">
-<text x="1000.00" y="733.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="end">7 dias recentes: 1.716 · anteriores: 1.617</text>
+<g data-summary-values="1716,1060">
+<text x="1000.00" y="733.00" fill="#a2aab1" font-size="10" font-weight="400" text-anchor="end">7 dias recentes: 1.716 · anteriores: 1.060</text>
 </g>
-<text x="66.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">15/12</text>
-<rect x="40.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#7c9896" data-heat-date="2026-12-15" data-heat-count="557"/>
-<text x="66.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">557</text>
-<text x="135.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">16/12</text>
-<rect x="109.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#a5bfb1" data-heat-date="2026-12-16" data-heat-count="580"/>
-<text x="135.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">580</text>
-<text x="204.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">17/12</text>
-<rect x="178.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#5d767b" data-heat-date="2026-12-17" data-heat-count="248"/>
-<text x="204.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">248</text>
-<text x="273.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">18/12</text>
-<rect x="247.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-18" data-heat-count="169"/>
-<text x="273.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">169</text>
-<text x="342.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">19/12</text>
-<rect x="316.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-19" data-heat-count="2"/>
-<text x="342.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">2</text>
-<text x="411.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">20/12</text>
-<rect x="385.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-20" data-heat-count="9"/>
-<text x="411.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">9</text>
-<text x="480.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">21/12</text>
-<rect x="454.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-21" data-heat-count="52"/>
-<text x="480.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">52</text>
-<text x="549.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">22/12</text>
-<rect x="523.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#303b42" data-heat-date="2026-12-22" data-heat-count="0"/>
-<text x="549.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">0</text>
-<text x="618.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">23/12</text>
-<rect x="592.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-23" data-heat-count="80"/>
-<text x="618.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">80</text>
-<text x="687.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">24/12</text>
-<rect x="661.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#7c9896" data-heat-date="2026-12-24" data-heat-count="505"/>
-<text x="687.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">505</text>
-<text x="756.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">25/12</text>
-<rect x="730.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#5d767b" data-heat-date="2026-12-25" data-heat-count="383"/>
-<text x="756.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">383</text>
-<text x="825.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">26/12</text>
-<rect x="799.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#7c9896" data-heat-date="2026-12-26" data-heat-count="417"/>
-<text x="825.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">417</text>
-<text x="894.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">27/12</text>
-<rect x="868.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#5d767b" data-heat-date="2026-12-27" data-heat-count="331"/>
-<text x="894.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">331</text>
-<text x="963.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">28/12</text>
-<rect x="937.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#303b42" data-heat-date="2026-12-28" data-heat-count="0"/>
+<text x="66.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">16/12</text>
+<rect x="40.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#a5bfb1" data-heat-date="2026-12-16" data-heat-count="580"/>
+<text x="66.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">580</text>
+<text x="135.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">17/12</text>
+<rect x="109.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#5d767b" data-heat-date="2026-12-17" data-heat-count="248"/>
+<text x="135.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">248</text>
+<text x="204.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">18/12</text>
+<rect x="178.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-18" data-heat-count="169"/>
+<text x="204.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">169</text>
+<text x="273.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">19/12</text>
+<rect x="247.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-19" data-heat-count="2"/>
+<text x="273.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">2</text>
+<text x="342.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">20/12</text>
+<rect x="316.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-20" data-heat-count="9"/>
+<text x="342.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">9</text>
+<text x="411.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">21/12</text>
+<rect x="385.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-21" data-heat-count="52"/>
+<text x="411.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">52</text>
+<text x="480.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">22/12</text>
+<rect x="454.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#303b42" data-heat-date="2026-12-22" data-heat-count="0"/>
+<text x="480.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">0</text>
+<text x="549.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">23/12</text>
+<rect x="523.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#43565d" data-heat-date="2026-12-23" data-heat-count="80"/>
+<text x="549.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">80</text>
+<text x="618.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">24/12</text>
+<rect x="592.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#7c9896" data-heat-date="2026-12-24" data-heat-count="505"/>
+<text x="618.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">505</text>
+<text x="687.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">25/12</text>
+<rect x="661.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#5d767b" data-heat-date="2026-12-25" data-heat-count="383"/>
+<text x="687.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">383</text>
+<text x="756.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">26/12</text>
+<rect x="730.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#7c9896" data-heat-date="2026-12-26" data-heat-count="417"/>
+<text x="756.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">417</text>
+<text x="825.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">27/12</text>
+<rect x="799.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#5d767b" data-heat-date="2026-12-27" data-heat-count="331"/>
+<text x="825.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">331</text>
+<text x="894.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">28/12</text>
+<rect x="868.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#303b42" data-heat-date="2026-12-28" data-heat-count="0"/>
+<text x="894.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">0</text>
+<text x="963.00" y="754.00" fill="#a2aab1" font-size="8" font-weight="400" text-anchor="middle">29/12</text>
+<rect x="937.00" y="763.00" width="53.00" height="28.00" rx="4" fill="#303b42" data-heat-date="2026-12-29" data-heat-count="0"/>
 <text x="963.50" y="782.00" fill="#e1e7e7" font-size="10" font-weight="500" text-anchor="middle">0</text>
-<g data-summary-values="6,8">
-<text x="40.00" y="821.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="start">Meta cumprida: 6 de 14 dias · sequência limitada à janela exibida</text>
+<g data-summary-values="5,9">
+<text x="40.00" y="821.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="start">Meta cumprida: 5 de 14 dias · sequência limitada à janela exibida</text>
 </g>
-<text x="1000.00" y="821.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">28/12/2026 (RN) · intervalo solicitado: 5 min (pode atrasar)</text>
+<text x="1000.00" y="821.00" fill="#a2aab1" font-size="9" font-weight="400" text-anchor="end">29/12/2026 (RN) · intervalo solicitado: 5 min (pode atrasar)</text>
 <line x1="40" y1="852" x2="1000" y2="852" stroke="#353d45"/>
 <text x="40.00" y="879.00" fill="#a2aab1" font-size="10" font-weight="600" text-anchor="start">PORTFÓLIO  /  GITHUB</text>
 <text x="40.00" y="912.00" fill="#d8dde1" font-size="20" font-weight="600" text-anchor="start">Projetos em destaque</text>
