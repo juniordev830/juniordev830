@@ -116,7 +116,7 @@
 | [roteiro-grupo-biblico](https://github.com/juniordev830/roteiro-grupo-biblico) | [Descrição](06.md#roteiro-grupo-biblico) | [Evidências](codigo-10.md#roteiro-grupo-biblico) |
 | [rpg-quest-python](https://github.com/juniordev830/rpg-quest-python) | [Descrição](06.md#rpg-quest-python) | [Evidências](codigo-10.md#rpg-quest-python) |
 | [secure-api-gateway](https://github.com/juniordev830/secure-api-gateway) | [Descrição](06.md#secure-api-gateway) | [Evidências](codigo-10.md#secure-api-gateway) |
-| [sentinel-atlas](https://github.com/juniordev830/sentinel-atlas) | [Descrição](06.md#sentinel-atlas) | [Evidências](codigo-10.md#sentinel-atlas) |
+| sentinel-atlas | [Descrição](06.md#sentinel-atlas) | [Evidências](codigo-10.md#sentinel-atlas) |
 | [series-de-pregacao](https://github.com/juniordev830/series-de-pregacao) | [Descrição](06.md#series-de-pregacao) | [Evidências](codigo-10.md#series-de-pregacao) |
 | [site-e-commerce-](https://github.com/juniordev830/site-e-commerce-) | [Descrição](06.md#site-e-commerce-) | [Evidências](codigo-10.md#site-e-commerce-) |
 | [space-miner-2d](https://github.com/juniordev830/space-miner-2d) | [Descrição](06.md#space-miner-2d) | [Evidências](codigo-10.md#space-miner-2d) |

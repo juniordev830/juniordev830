@@ -69,7 +69,7 @@ class DashboardTests(unittest.TestCase):
         root = ElementTree.fromstring(xml)
         self.assertEqual(root.attrib["height"], "1084")
         for title in ("Projetos em destaque", "Plataforma de Recrutamento",
-                      "Atlas Sentinela", "Controle de Gastos"):
+                      "Brazil Cycling Legends", "Auxiliar PJ"):
             self.assertIn(title, xml)
         self.assertIn("Contribuições diárias", xml)
         self.assertNotIn("<image", xml)

@@ -187,19 +187,19 @@
 <rect x="198.00" y="1015.00" width="58.00" height="23.00" rx="5" fill="#304050"/>
 <text x="206.00" y="1031.00" fill="#e3edfa" font-size="11" font-weight="600" text-anchor="start">SQLite</text>
 <rect x="368.00" y="931.00" width="304.00" height="123.00" rx="10" fill="#222d38" stroke="#3c4b5a"/>
-<text x="384.00" y="958.00" fill="#a3cfff" font-size="15" font-weight="600" text-anchor="start">Atlas Sentinela</text>
-<text x="384.00" y="983.00" fill="#d2dbe5" font-size="12" font-weight="400" text-anchor="start">Monitoramento geoespacial</text>
-<text x="384.00" y="1000.00" fill="#d2dbe5" font-size="12" font-weight="400" text-anchor="start">experimental e globo 3D.</text>
-<rect x="384.00" y="1015.00" width="58.00" height="23.00" rx="5" fill="#304050"/>
-<text x="392.00" y="1031.00" fill="#e3edfa" font-size="11" font-weight="600" text-anchor="start">Python</text>
-<rect x="448.00" y="1015.00" width="65.00" height="23.00" rx="5" fill="#304050"/>
-<text x="456.00" y="1031.00" fill="#e3edfa" font-size="11" font-weight="600" text-anchor="start">FastAPI</text>
-<rect x="519.00" y="1015.00" width="33.00" height="23.00" rx="5" fill="#304050"/>
-<text x="527.00" y="1031.00" fill="#e3edfa" font-size="11" font-weight="600" text-anchor="start">3D</text>
+<text x="384.00" y="958.00" fill="#a3cfff" font-size="15" font-weight="600" text-anchor="start">Brazil Cycling Legends</text>
+<text x="384.00" y="983.00" fill="#d2dbe5" font-size="12" font-weight="400" text-anchor="start">Ciclismo em 3D com 189 etapas</text>
+<text x="384.00" y="1000.00" fill="#d2dbe5" font-size="12" font-weight="400" text-anchor="start">nas 27 unidades federativas.</text>
+<rect x="384.00" y="1015.00" width="33.00" height="23.00" rx="5" fill="#304050"/>
+<text x="392.00" y="1031.00" fill="#e3edfa" font-size="11" font-weight="600" text-anchor="start">JS</text>
+<rect x="423.00" y="1015.00" width="72.00" height="23.00" rx="5" fill="#304050"/>
+<text x="431.00" y="1031.00" fill="#e3edfa" font-size="11" font-weight="600" text-anchor="start">Three.js</text>
+<rect x="501.00" y="1015.00" width="33.00" height="23.00" rx="5" fill="#304050"/>
+<text x="509.00" y="1031.00" fill="#e3edfa" font-size="11" font-weight="600" text-anchor="start">3D</text>
 <rect x="696.00" y="931.00" width="304.00" height="123.00" rx="10" fill="#222d38" stroke="#3c4b5a"/>
-<text x="712.00" y="958.00" fill="#a3cfff" font-size="15" font-weight="600" text-anchor="start">Controle de Gastos</text>
-<text x="712.00" y="983.00" fill="#d2dbe5" font-size="12" font-weight="400" text-anchor="start">API para organizar receitas</text>
-<text x="712.00" y="1000.00" fill="#d2dbe5" font-size="12" font-weight="400" text-anchor="start">e despesas familiares.</text>
+<text x="712.00" y="958.00" fill="#a3cfff" font-size="15" font-weight="600" text-anchor="start">Auxiliar PJ</text>
+<text x="712.00" y="983.00" fill="#d2dbe5" font-size="12" font-weight="400" text-anchor="start">Gestão financeira local para</text>
+<text x="712.00" y="1000.00" fill="#d2dbe5" font-size="12" font-weight="400" text-anchor="start">PJ e pequenas empresas.</text>
 <rect x="712.00" y="1015.00" width="33.00" height="23.00" rx="5" fill="#304050"/>
 <text x="720.00" y="1031.00" fill="#e3edfa" font-size="11" font-weight="600" text-anchor="start">C#</text>
 <rect x="751.00" y="1015.00" width="44.00" height="23.00" rx="5" fill="#304050"/>

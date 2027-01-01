@@ -264,8 +264,8 @@ def render_svg(data: dict, generated_at: datetime) -> str:
     text(40,912,'Projetos em destaque',20,ink,'600')
     projects = [
         ('Plataforma de Recrutamento', ('Vagas, candidaturas e API REST', 'com autenticação.'), ('Node.js','Express','SQLite')),
-        ('Atlas Sentinela', ('Monitoramento geoespacial', 'experimental e globo 3D.'), ('Python','FastAPI','3D')),
-        ('Controle de Gastos', ('API para organizar receitas', 'e despesas familiares.'), ('C#','.NET','SQLite')),
+        ('Brazil Cycling Legends', ('Ciclismo em 3D com 189 etapas', 'nas 27 unidades federativas.'), ('JS','Three.js','3D')),
+        ('Auxiliar PJ', ('Gestão financeira local para', 'PJ e pequenas empresas.'), ('C#','.NET','SQLite')),
     ]
     for i, (name, description, tags) in enumerate(projects):
         x = 40 + i * 328
@@ -317,7 +317,7 @@ def render_chart(data: dict) -> str:
     """Version the image by its data so changed counts get a new cache URL."""
     from hashlib import sha256
 
-    version = sha256(json.dumps({"design": "overview-v7-accurate-daily-goal", "daily_goal": DAILY_GOAL, "year_total": data["year_total"], "days": [d.isoformat() for d in data["days"]],
+    version = sha256(json.dumps({"design": "overview-v8-cycling", "daily_goal": DAILY_GOAL, "year_total": data["year_total"], "days": [d.isoformat() for d in data["days"]],
                                  "counts": data["counts"],
                                  "week_average": data["week_average"]}, sort_keys=True).encode()).hexdigest()[:12]
     return '\n'.join([

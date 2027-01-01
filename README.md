@@ -7,19 +7,16 @@
 <div align="center">
   <strong>João Júnior</strong> · Engenharia de Software em formação
 
-  <p>Desenvolvendo soluções modernas com foco em aplicações web, APIs, automação e arquitetura de software.</p>
+  <p>Busco uma oportunidade em desenvolvimento de software. Crio aplicações web, APIs e automações com Java, Spring Boot, React e TypeScript.</p>
 </div>
 
-<!-- STUDY-SUPPORT:START -->
-<p align="center">
-  <a href="./assets/pix-estudos-qr.svg" title="Abrir QR Code Pix em tamanho maior">
-    <picture>
-      <source media="(max-width: 767px)" srcset="./assets/apoie-meus-estudos-mobile.svg" />
-      <img src="./assets/apoie-meus-estudos.svg" alt="Apoie meus estudos. Se algum dos meus projetos te ajudou, considere contribuir voluntariamente para apoiar meus estudos e formação em tecnologia. Abra o QR Code Pix em tamanho maior." />
-    </picture>
-  </a>
-</p>
-<!-- STUDY-SUPPORT:END -->
+## Projetos em destaque
+
+<div align="center">
+  <a href="https://github.com/juniordev830/plataforma-de-recrutamento"><img src="assets/projetos/recrutamento.svg" width="32%" alt="Plataforma de Recrutamento: vagas, candidaturas e API REST com autenticação. Node.js, Express e SQLite." /></a>
+  <a href="https://github.com/juniordev830/Brasil-Tour-Legends"><img src="assets/projetos/ciclismo.svg" width="32%" alt="Brazil Cycling Legends — ciclismo 3D com 189 etapas nas 27 unidades federativas. JavaScript e Three.js." /></a>
+  <a href="https://github.com/juniordev830/ebd-jovens-planner"><img src="assets/projetos/ebd.svg" width="32%" alt="Planejador EBD Jovens: planeje aulas, distribua o tempo e organize referências bíblicas." /></a>
+</div>
 
 <h3 align="center">Principais Tecnologias</h3>
 
@@ -42,21 +39,13 @@
   </tr>
 </table>
 
-## Projetos em destaque
-
-<div align="center">
-  <a href="https://github.com/juniordev830/plataforma-de-recrutamento"><img src="assets/projetos/recrutamento.svg" width="32%" alt="Plataforma de Recrutamento: vagas, candidaturas e API REST com autenticação. Node.js, Express e SQLite." /></a>
-  <a href="https://github.com/juniordev830/sentinel-atlas"><img src="assets/projetos/sentinel.svg" width="32%" alt="Sentinel Atlas: monitoramento geoespacial experimental e globo 3D. Python e FastAPI." /></a>
-  <a href="https://github.com/juniordev830/ebd-jovens-planner"><img src="assets/projetos/ebd.svg" width="32%" alt="Planejador EBD Jovens: planeje aulas, distribua o tempo e organize referências bíblicas." /></a>
-</div>
-
 <!-- CONTRIBUTIONS:START -->
 
 <!-- CONTRIBUTIONS:METRICS <strong>0</strong><strong>0</strong><strong>748</strong><strong>11.765</strong> -->
 
 <p align="center">
 <a href="https://joao-github-dashboard.joaosilva42333.chatgpt.site">
-<img src="https://raw.githubusercontent.com/juniordev830/juniordev830/main/assets/contribuicoes-diarias.svg?v=000ff9adff30" width="1040" alt="Painel unificado de contribuições, evolução diária, intensidade e projetos em destaque."/>
+<img src="https://raw.githubusercontent.com/juniordev830/juniordev830/main/assets/contribuicoes-diarias.svg?v=8d66942eb24f" width="1040" alt="Painel unificado de contribuições, evolução diária, intensidade e projetos em destaque."/>
 </a>
 </p>
 
@@ -68,7 +57,7 @@
   <h2>Portfólio de Projetos</h2>
   <p><sub>Visão executiva de estágio técnico, validação e últimas movimentações dos repositórios.</sub></p>
   <a href="docs/ANDAMENTO_DOS_PROJETOS.md">
-    <img src="https://raw.githubusercontent.com/juniordev830/juniordev830/main/assets/portfolio-andamento.svg?v=d8ef56851bf2" width="100%" alt="Panorama tecnico de todos os repositorios"/>
+    <img src="https://raw.githubusercontent.com/juniordev830/juniordev830/main/assets/portfolio-andamento.svg?v=0537e3d5647b" width="100%" alt="Panorama tecnico de todos os repositorios"/>
   </a>
   <p><a href="docs/ANDAMENTO_DOS_PROJETOS.md"><strong>Consultar detalhes dos projetos</strong></a></p>
 </div>
@@ -137,7 +126,7 @@ flowchart TD
 </div>
 
 <details>
-<summary><strong>01 · Engenharia de Software, APIs e Infraestrutura</strong> — 20 projetos · 1 privado</summary>
+<summary><strong>01 · Engenharia de Software, APIs e Infraestrutura</strong> — 19 projetos · 1 privado</summary>
 
 <details>
 <summary><strong>Back-end e serviços</strong> · 8 projetos</summary>
@@ -155,7 +144,7 @@ flowchart TD
 </details>
 
 <details>
-<summary><strong>DevOps, segurança e observabilidade</strong> · 7 projetos</summary>
+<summary><strong>DevOps, segurança e observabilidade</strong> · 6 projetos</summary>
 
 
 - [devops-control-center](https://github.com/juniordev830/devops-control-center)
@@ -164,7 +153,6 @@ flowchart TD
 - [infrastructure-as-code-lab](https://github.com/juniordev830/infrastructure-as-code-lab)
 - [api-test-studio](https://github.com/juniordev830/api-test-studio)
 - [ai-incident-analyzer](https://github.com/juniordev830/ai-incident-analyzer)
-- [sentinel-atlas](https://github.com/juniordev830/sentinel-atlas)
 
 </details>
 
@@ -225,12 +213,13 @@ flowchart TD
 </details>
 
 <details>
-<summary><strong>03 · Jogos e Simulações</strong> — 16 projetos</summary>
+<summary><strong>03 · Jogos e Simulações</strong> — 17 projetos</summary>
 
 <details>
-<summary><strong>Ação, arcade e esportes</strong> · 8 projetos</summary>
+<summary><strong>Ação, arcade e esportes</strong> · 9 projetos</summary>
 
 
+- [Brasil-Tour-Legends](https://github.com/juniordev830/Brasil-Tour-Legends)
 - [corrida-maluca-](https://github.com/juniordev830/corrida-maluca-)
 - [2d-platformer-csharp](https://github.com/juniordev830/2d-platformer-csharp)
 - [space-shooter-js](https://github.com/juniordev830/space-shooter-js)
@@ -391,3 +380,14 @@ flowchart TD
 </details>
 
 <!-- PROJECT-MAP:END -->
+
+<!-- STUDY-SUPPORT:START -->
+<p align="center">
+  <a href="./assets/pix-estudos-qr.svg" title="Abrir QR Code Pix em tamanho maior">
+    <picture>
+      <source media="(max-width: 767px)" srcset="./assets/apoie-meus-estudos-mobile.svg" />
+      <img src="./assets/apoie-meus-estudos.svg" alt="Apoie meus estudos. Se algum dos meus projetos te ajudou, considere contribuir voluntariamente para apoiar meus estudos e formação em tecnologia. Abra o QR Code Pix em tamanho maior." />
+    </picture>
+  </a>
+</p>
+<!-- STUDY-SUPPORT:END -->
