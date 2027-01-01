@@ -34,7 +34,7 @@ class PortfolioProgressTests(unittest.TestCase):
     def test_visual_redesign_preserves_true_evidence_counts(self):
         example = [
             sample("pixel-farm-seasons", tests=True, ci=True),
-            sample("sentinel-atlas", tests=True, ci=True),
+            sample("Brasil-Tour-Legends", tests=True, ci=True),
             sample("plataforma-de-recrutamento", code=True),
             sample("infrastructure-as-code-lab", code=True, tests=True),
         ]
@@ -90,7 +90,7 @@ class PortfolioProgressTests(unittest.TestCase):
             replace_section("without markers", "NEW")
 
     def test_restricted_repositories_are_not_misclassified_as_empty(self):
-        restricted = sample("codvision", docs=False, code=False, partial=True)
+        restricted = sample("privado-exemplo", docs=False, code=False, partial=True)
         restricted["restricted"] = True
         public = sample("publico", tests=True, ci=True)
         self.assertEqual(stage(restricted), "Acesso restrito")
@@ -99,6 +99,21 @@ class PortfolioProgressTests(unittest.TestCase):
         report = render_report([restricted, public])
         self.assertIn("N/D", report)
         self.assertIn("Auditados: 1", report)
+        self.assertNotIn("privado-exemplo", report + render_svg([restricted, public]))
+        self.assertIn("| Projeto privado 1 |", report)
+
+    @patch("scripts.render_portfolio_progress.inspect_repo")
+    @patch("scripts.render_portfolio_progress.github_json")
+    def test_only_public_repositories_are_inspected(self, api, inspect):
+        public = dict(name="visivel", visibility="public", private=False)
+        api.return_value = [public, dict(name="interno", visibility="internal"),
+                            dict(name="sigiloso", visibility="private", private=True),
+                            dict(name="desconhecido")]
+        inspect.return_value = sample("visivel")
+        rows = collect("test")
+        inspect.assert_called_once_with(public, "test")
+        self.assertEqual(summaries(rows)["restricted"], 2)
+        self.assertEqual([row["name"] for row in rows], ["visivel", "", ""])
 
     def test_snapshot_windows_are_six_hours_in_utc(self):
         self.assertEqual(snapshot_marker(datetime(2026, 11, 12, 5, 59, tzinfo=timezone.utc)),

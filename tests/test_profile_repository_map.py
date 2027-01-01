@@ -37,6 +37,27 @@ class ProjectMapTests(unittest.TestCase):
         self.assertEqual(sum(counts), 100)
         self.assertIn("98 projetos públicos e 2 privados", self.section)
 
+    def test_map_and_catalogue_match_public_inventory(self):
+        def projects(text):
+            return set(re.findall(r"\]\(https://github\.com/juniordev830/([\w.-]+)\)", text))
+
+        docs = README.parent / "docs"
+        snapshot = (docs / "ANDAMENTO_DOS_PROJETOS.md").read_text(encoding="utf-8")
+        public = projects(snapshot)
+        self.assertEqual(projects(self.section), public)
+        self.assertEqual(projects((docs / "PORTFOLIO.md").read_text(encoding="utf-8")), public)
+        for row in snapshot.splitlines():
+            if "| Acesso restrito |" in row:
+                self.assertRegex(row, r"^\| Projeto privado \d+ \| Acesso restrito \|")
+
+    def test_featured_projects_are_listed_and_have_local_cards(self):
+        text = README.read_text(encoding="utf-8").split("## Projetos em destaque")[1]
+        cards = re.findall(r'<a href="https://github.com/juniordev830/([\w.-]+)"><img src="(assets/projetos/[^"]+)"', text)
+        self.assertEqual(len(cards), 3)
+        for project, card in cards:
+            self.assertIn(f"/{project})", self.section)
+            self.assertTrue((README.parent / card).is_file())
+
     def test_links_are_valid_unique_and_public_count_is_consistent(self):
         urls = re.findall(
             r"\[[^\]\n]+\]\(https://github\.com/juniordev830/([^\)\n]+)\)",

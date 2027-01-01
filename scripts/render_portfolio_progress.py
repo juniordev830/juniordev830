@@ -18,8 +18,8 @@ REPORT = ROOT / "docs" / "ANDAMENTO_DOS_PROJETOS.md"
 START = "<!-- PORTFOLIO-STATUS:START -->"
 END = "<!-- PORTFOLIO-STATUS:END -->"
 OWNER = "juniordev830"
-# Repositorios privados conhecidos, inacessiveis ao token do workflow.
-KNOWN_RESTRICTED = ("codvision", "adc-de-fuc-ebd")
+# O painel público só precisa da contagem declarada no mapa do perfil.
+RESTRICTED_COUNT = 2
 API = "https://api.github.com"
 CODE_EXTS = (".py", ".js", ".jsx", ".ts", ".tsx", ".java", ".cs", ".go", ".cpp",
              ".c", ".h", ".gd", ".rb", ".rs", ".php", ".html", ".css", ".sql",
@@ -108,23 +108,22 @@ def collect(token: str) -> list[dict]:
         items = github_json(f"/users/{OWNER}/repos?type=owner&per_page=100&page={page}", token)
         if not isinstance(items, list):
             raise ValueError("Listagem invalida do GitHub")
-        repositories.extend(items)
+        repositories.extend(repo for repo in items
+                            if repo.get("visibility") == "public" and not repo.get("private"))
         if len(items) < 100:
             break
     if not repositories:
         raise ValueError("Nenhum repositorio recuperado; dados anteriores preservados")
     with ThreadPoolExecutor(max_workers=6) as workers:
         projects = list(workers.map(lambda repo: inspect_repo(repo, token), repositories))
-    listed = {project["name"] for project in projects}
-    for name in KNOWN_RESTRICTED:
-        if name not in listed:
-            projects.append({
-                "name": name, "url": f"https://github.com/{OWNER}/{name}",
-                "pushed": "", "pushed_iso": "", "docs": False, "code": False,
-                "tests": False, "ci": False, "archived": False,
-                "partial": True, "restricted": True,
-            })
-    return sorted(projects, key=lambda project: project["name"].casefold())
+    projects.sort(key=lambda project: project["name"].casefold())
+    for _ in range(RESTRICTED_COUNT):
+        projects.append({
+            "name": "", "url": "", "pushed": "", "pushed_iso": "",
+            "docs": False, "code": False, "tests": False, "ci": False,
+            "archived": False, "partial": True, "restricted": True,
+        })
+    return projects
 
 
 def stage(item: dict) -> str:
@@ -272,11 +271,11 @@ def render_svg(projects: list[dict]) -> str:
     section(489, 232, 607, 317, "Projetos em foco", "Estágio técnico observado, sem percentuais de conclusão")
     featured = [
         "pixel-farm-seasons",
-        "sentinel-atlas",
+        "Brasil-Tour-Legends",
         "plataforma-de-recrutamento",
         "infrastructure-as-code-lab",
     ]
-    by_name = {p["name"]: p for p in projects}
+    by_name = {p["name"]: p for p in projects if not p.get("restricted")}
     for i, name in enumerate(featured):
         if name not in by_name:
             continue
@@ -353,12 +352,16 @@ def render_report(projects: list[dict]) -> str:
         "| :-- | :-- | :--: | :--: | :--: | :-- | :--: | :-- |",
     ]
     for p in projects:
-        checks = (["N/D"] * 5 if p.get("restricted") else [
+        if p.get("restricted"):
+            continue
+        checks = [
             *("Sim" if p[x] else "—" for x in ("code", "tests", "ci")),
             p.get("ci_result", "—"), "Sim" if p["docs"] else "—",
-        ])
+        ]
         name = p["name"].replace("|", r"\|")
         lines.append(f"| [{name}]({p['url']}) | {stage(p)} | {' | '.join(checks)} | {p['pushed'] or 'Indisponivel'} |")
+    for index in range(1, count["restricted"] + 1):
+        lines.append(f"| Projeto privado {index} | Acesso restrito | N/D | N/D | N/D | N/D | N/D | Indisponivel |")
     lines += [
         "",
         "## Metodologia",
@@ -369,7 +372,7 @@ def render_report(projects: list[dict]) -> str:
         "- **Implementacao:** arquivos de codigo encontrados, sem evidencias de testes.",
         "- **Estruturacao:** README presente, sem codigo identificado.",
         "- **Inspecao parcial:** a API informou arvore truncada; indicadores podem estar incompletos.",
-        "- **Acesso restrito:** repositorio privado conhecido, mas sem permissao do GITHUB_TOKEN. N/D nao significa ausencia.",
+        "- **Acesso restrito:** total privado declarado no perfil, sem consultar os repositorios privados. N/D nao significa ausencia.",
         "- **Ultimo push:** data da alteracao mais recente no repositorio; nao indica maturidade.",
         "- Um nome de arquivo de teste nao garante que ele seja executado ou aprovado.",
         "",

@@ -64,11 +64,13 @@ Evidência estática amostral; não comprova execução nem cobertura de todas a
 
 ## sentinel-atlas
 
-[Repositório](https://github.com/juniordev830/sentinel-atlas) · árvore `d8366a7e74aace961e10c9df01439e9685e8ab18`
+> Registro histórico de novembro de 2026. O endereço original está indisponível.
+
+Repositório · árvore `d8366a7e74aace961e10c9df01439e9685e8ab18`
 
 - Código (154 arquivos filtrados): `backend/ai.py`, `backend/alerts.py`, `backend/app.py`, `backend/geo_layers.py`, `backend/location.py`, `backend/orbits.py`, `backend/routing.py`, `backend/shared_limits.py`, `backend/source_clients.py`, `backend/storage.py`, `data/adminBoundaries.js`, `data/adsbLolFallback.js`, `data/aircraftClass.js`, `data/aircraftEmergency.js`, `data/aircraftIcons.js`, `data/aircraftMeta.js`, `data/aircraftNearbyPolicy.js`, `data/aircraftRecession.js`, `data/aisLiveVessels.js`, `data/aisStreamAdapter.js`, `data/aisWatchdog.js`, `data/alprCameras.js`, `data/analystEngine.js`, `data/approxDistance.js`, `data/bhoteKoshiEmbeddedMedia.js`, `data/bhoteKoshiEvent.js`, `data/bhoteKoshiFloodPath.js`, `data/bhoteKoshiIncidentPlaces.js`, `data/bhoteKoshiLocator.js`, `data/bhoteKoshiShotPaths.js`.
 - Build/dependências: `Dockerfile`, `backend/requirements.txt`, `compose.yaml`, `docker-compose.yml`.
-- Arquivo lido: [backend/app.py](https://github.com/juniordev830/sentinel-atlas/blob/main/backend/app.py) · blob `36727b21f7fc`.
+- Arquivo lido: backend/app.py · blob `36727b21f7fc`.
 - Declarações: `validate_analysis_items`, `AIAnalyzeInput`, `validate_assets`, `validate_fences`, `AIQueryInput`, `validate_context`, `GeofenceInput`, `PositionInput`, `SessionLoginInput`, `_release_lease`, `_session_digest`, `_valid_session_cookie`, `_is_same_origin`, `optional_token_auth`, `browser_login_page`, `create_browser_session`, `end_browser_session`, `health`, `sources`, `public_config`, `geoint_layers`, `geoint_layer_data`, `satellites`, `starlink`, `aircraft`, `bicycle`, `create_geofence`, `list_geofences`, `delete_geofence`, `position_history`, `valid_map_coordinate`, `map_features`, `location_info`, `ai_analyze`, `ai_query`.
 - Imports: `__future__`, `asyncio`, `json`, `math`, `hmac`, `os`, `logging`, `sqlite3`, `sys`, `secrets`, `time`, `urllib.parse`, `dataclasses`, `pathlib`, `typing`.
 - Rotas literais: `GET /login`, `POST /api/session`, `POST /api/session/logout`, `GET /api/health`, `GET /api/sources`, `GET /api/public-config`, `GET /api/geoint/layers`, `GET /api/geoint/layers/{layer_id}`, `GET /api/sources/satellites`, `GET /api/sources/starlink`, `GET /api/sources/aircraft`, `GET /api/routes/bicycle`, `POST /api/geofences`, `GET /api/geofences`, `DELETE /api/geofences/{name}`, `GET /api/positions/history`, `GET /api/map/features`, `GET /api/location/info`, `POST /api/ai/analyze`, `POST /api/ai/query`.

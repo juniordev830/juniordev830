@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="248" viewBox="0 0 1040 248" role="img" aria-labelledby="title desc">
 <title id="title">Projetos em destaque — João Júnior</title>
-<desc id="desc">Plataforma de Recrutamento, Atlas Sentinela e Controle de Gastos, com descrições e tecnologias.</desc>
+<desc id="desc">Plataforma de Recrutamento, Brazil Cycling Legends e Auxiliar PJ, com descrições e tecnologias.</desc>
 <rect width="1040" height="248" rx="18" fill="#171d24"/>
 <rect x="1" y="1" width="1038" height="246" rx="17" fill="none" stroke="#33414e"/>
 <text x="30" y="31" fill="#9db3ca" font-family="Arial, sans-serif" font-size="10" letter-spacing="1.2">PORTFÓLIO / GITHUB</text>
@@ -18,19 +18,19 @@
   <rect x="183" y="181" width="55" height="23" rx="5" fill="#2b3a4c"/>
   <text x="191" y="197" fill="#e3edfa" font-size="11">SQLite</text>
   <rect x="365" y="94" width="310" height="127" rx="10" fill="#1c2733" stroke="#3c4b5a"/>
-  <text x="381" y="119" fill="#a3cfff" font-size="15" font-weight="700">Atlas Sentinela</text>
-  <text x="381" y="143" fill="#d2dbe5" font-size="12">Monitoramento geoespacial</text>
-  <text x="381" y="161" fill="#d2dbe5" font-size="12">experimental e globo 3D.</text>
+  <text x="381" y="119" fill="#a3cfff" font-size="15" font-weight="700">Brazil Cycling Legends</text>
+  <text x="381" y="143" fill="#d2dbe5" font-size="12">Ciclismo em 3D com 189 etapas</text>
+  <text x="381" y="161" fill="#d2dbe5" font-size="12">nas 27 unidades federativas.</text>
   <rect x="381" y="181" width="60" height="23" rx="5" fill="#2b3a4c"/>
-  <text x="389" y="197" fill="#e3edfa" font-size="11">Python</text>
+  <text x="389" y="197" fill="#e3edfa" font-size="11">JS</text>
   <rect x="447" y="181" width="61" height="23" rx="5" fill="#2b3a4c"/>
-  <text x="454" y="197" fill="#e3edfa" font-size="11">FastAPI</text>
+  <text x="454" y="197" fill="#e3edfa" font-size="11">Three.js</text>
   <rect x="514" y="181" width="32" height="23" rx="5" fill="#2b3a4c"/>
   <text x="522" y="197" fill="#e3edfa" font-size="11">3D</text>
   <rect x="700" y="94" width="310" height="127" rx="10" fill="#1c2733" stroke="#3c4b5a"/>
-  <text x="716" y="119" fill="#a3cfff" font-size="15" font-weight="700">Controle de Gastos</text>
-  <text x="716" y="143" fill="#d2dbe5" font-size="12">API para organizar receitas</text>
-  <text x="716" y="161" fill="#d2dbe5" font-size="12">e despesas familiares.</text>
+  <text x="716" y="119" fill="#a3cfff" font-size="15" font-weight="700">Auxiliar PJ</text>
+  <text x="716" y="143" fill="#d2dbe5" font-size="12">Gestão financeira local para</text>
+  <text x="716" y="161" fill="#d2dbe5" font-size="12">PJ e pequenas empresas.</text>
   <rect x="716" y="181" width="33" height="23" rx="5" fill="#2b3a4c"/>
   <text x="725" y="197" fill="#e3edfa" font-size="11">C#</text>
   <rect x="755" y="181" width="45" height="23" rx="5" fill="#2b3a4c"/>
